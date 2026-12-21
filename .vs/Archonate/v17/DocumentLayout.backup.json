@@ -1,0 +1,117 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\sbape\\Documents\\My Games\\Terraria\\tModLoader\\ModSources\\Archonate\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{9F8D5E01-1CF7-4006-8E2A-FE08A5DA97D5}|Archonate.csproj|c:\\users\\sbape\\documents\\my games\\terraria\\tmodloader\\modsources\\archonate\\content\\tiles\\doors\\demonsteelgateopen.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9F8D5E01-1CF7-4006-8E2A-FE08A5DA97D5}|Archonate.csproj|solutionrelative:content\\tiles\\doors\\demonsteelgateopen.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F8D5E01-1CF7-4006-8E2A-FE08A5DA97D5}|Archonate.csproj|c:\\users\\sbape\\documents\\my games\\terraria\\tmodloader\\modsources\\archonate\\content\\tiles\\doors\\demonsteelgateclosed.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9F8D5E01-1CF7-4006-8E2A-FE08A5DA97D5}|Archonate.csproj|solutionrelative:content\\tiles\\doors\\demonsteelgateclosed.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F8D5E01-1CF7-4006-8E2A-FE08A5DA97D5}|Archonate.csproj|c:\\users\\sbape\\documents\\my games\\terraria\\tmodloader\\modsources\\archonate\\content\\items\\tileitems\\demonsteelgate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9F8D5E01-1CF7-4006-8E2A-FE08A5DA97D5}|Archonate.csproj|solutionrelative:content\\items\\tileitems\\demonsteelgate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F8D5E01-1CF7-4006-8E2A-FE08A5DA97D5}|Archonate.csproj|c:\\users\\sbape\\documents\\my games\\terraria\\tmodloader\\modsources\\archonate\\content\\tiles\\craftingstations\\demonsteelforge.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9F8D5E01-1CF7-4006-8E2A-FE08A5DA97D5}|Archonate.csproj|solutionrelative:content\\tiles\\craftingstations\\demonsteelforge.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F8D5E01-1CF7-4006-8E2A-FE08A5DA97D5}|Archonate.csproj|c:\\users\\sbape\\documents\\my games\\terraria\\tmodloader\\modsources\\archonate\\content\\items\\demonsteelplating.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9F8D5E01-1CF7-4006-8E2A-FE08A5DA97D5}|Archonate.csproj|solutionrelative:content\\items\\demonsteelplating.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F8D5E01-1CF7-4006-8E2A-FE08A5DA97D5}|Archonate.csproj|c:\\users\\sbape\\documents\\my games\\terraria\\tmodloader\\modsources\\archonate\\content\\items\\tileitems\\shale.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9F8D5E01-1CF7-4006-8E2A-FE08A5DA97D5}|Archonate.csproj|solutionrelative:content\\items\\tileitems\\shale.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "DemonSteelPlating.cs",
+              "DocumentMoniker": "C:\\Users\\sbape\\Documents\\My Games\\Terraria\\tModLoader\\ModSources\\Archonate\\Content\\Items\\DemonSteelPlating.cs",
+              "RelativeDocumentMoniker": "Content\\Items\\DemonSteelPlating.cs",
+              "ToolTip": "C:\\Users\\sbape\\Documents\\My Games\\Terraria\\tModLoader\\ModSources\\Archonate\\Content\\Items\\DemonSteelPlating.cs",
+              "RelativeToolTip": "Content\\Items\\DemonSteelPlating.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-17T01:11:44.087Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Shale.cs",
+              "DocumentMoniker": "C:\\Users\\sbape\\Documents\\My Games\\Terraria\\tModLoader\\ModSources\\Archonate\\Content\\Items\\TileItems\\Shale.cs",
+              "RelativeDocumentMoniker": "Content\\Items\\TileItems\\Shale.cs",
+              "ToolTip": "C:\\Users\\sbape\\Documents\\My Games\\Terraria\\tModLoader\\ModSources\\Archonate\\Content\\Items\\TileItems\\Shale.cs",
+              "RelativeToolTip": "Content\\Items\\TileItems\\Shale.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-17T01:10:25.774Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "DemonSteelGate.cs",
+              "DocumentMoniker": "C:\\Users\\sbape\\Documents\\My Games\\Terraria\\tModLoader\\ModSources\\Archonate\\Content\\Items\\TileItems\\DemonSteelGate.cs",
+              "RelativeDocumentMoniker": "Content\\Items\\TileItems\\DemonSteelGate.cs",
+              "ToolTip": "C:\\Users\\sbape\\Documents\\My Games\\Terraria\\tModLoader\\ModSources\\Archonate\\Content\\Items\\TileItems\\DemonSteelGate.cs",
+              "RelativeToolTip": "Content\\Items\\TileItems\\DemonSteelGate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-16T23:43:40.584Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "DemonSteelForge.cs",
+              "DocumentMoniker": "C:\\Users\\sbape\\Documents\\My Games\\Terraria\\tModLoader\\ModSources\\Archonate\\Content\\Tiles\\CraftingStations\\DemonSteelForge.cs",
+              "RelativeDocumentMoniker": "Content\\Tiles\\CraftingStations\\DemonSteelForge.cs",
+              "ToolTip": "C:\\Users\\sbape\\Documents\\My Games\\Terraria\\tModLoader\\ModSources\\Archonate\\Content\\Tiles\\CraftingStations\\DemonSteelForge.cs",
+              "RelativeToolTip": "Content\\Tiles\\CraftingStations\\DemonSteelForge.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAABHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-10T21:26:27.951Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "DemonSteelGateClosed.cs",
+              "DocumentMoniker": "C:\\Users\\sbape\\Documents\\My Games\\Terraria\\tModLoader\\ModSources\\Archonate\\Content\\Tiles\\Doors\\DemonSteelGateClosed.cs",
+              "RelativeDocumentMoniker": "Content\\Tiles\\Doors\\DemonSteelGateClosed.cs",
+              "ToolTip": "C:\\Users\\sbape\\Documents\\My Games\\Terraria\\tModLoader\\ModSources\\Archonate\\Content\\Tiles\\Doors\\DemonSteelGateClosed.cs",
+              "RelativeToolTip": "Content\\Tiles\\Doors\\DemonSteelGateClosed.cs",
+              "ViewState": "AgIAACcAAAAAAAAAAAA1wDEAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-10T21:21:43.02Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "DemonSteelGateOpen.cs",
+              "DocumentMoniker": "C:\\Users\\sbape\\Documents\\My Games\\Terraria\\tModLoader\\ModSources\\Archonate\\Content\\Tiles\\Doors\\DemonSteelGateOpen.cs",
+              "RelativeDocumentMoniker": "Content\\Tiles\\Doors\\DemonSteelGateOpen.cs",
+              "ToolTip": "C:\\Users\\sbape\\Documents\\My Games\\Terraria\\tModLoader\\ModSources\\Archonate\\Content\\Tiles\\Doors\\DemonSteelGateOpen.cs",
+              "RelativeToolTip": "Content\\Tiles\\Doors\\DemonSteelGateOpen.cs",
+              "ViewState": "AgIAACcAAAAAAAAAAAAYwDAAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-10T21:42:31.257Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

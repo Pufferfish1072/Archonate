@@ -1,3 +1,0 @@
-displayName = Archonate
-author = Pufferfish1072
-version = 0.1
