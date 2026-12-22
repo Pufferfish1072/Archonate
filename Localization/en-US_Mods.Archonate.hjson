@@ -71,6 +71,11 @@ Items: {
 		DisplayName: Shale
 		Tooltip: ""
 	}
+
+	DemonSteelGate: {
+		DisplayName: Demon Steel Gate
+		Tooltip: ""
+	}
 }
 
 Buffs: {
@@ -84,5 +89,3 @@ Buffs: {
 		DisplayName: Blazing Crusader Hellfire
 	}
 }
-
-WorldGen.MountainPassMessage: Mods.Archonate.WorldGen.MountainPassMessage

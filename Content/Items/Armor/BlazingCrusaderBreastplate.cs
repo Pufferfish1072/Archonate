@@ -34,6 +34,7 @@ namespace Archonate.Content.Items.Armor
         {
             player.GetDamage(DamageClass.Melee) += 0.1f;
             player.GetCritChance(DamageClass.Melee) += 8;
+            //player.GetModPlayer<BlazingShoulderRamPlayer>().breastplateEquipped = true;
         }
         public override bool IsArmorSet(Item head, Item body, Item legs)
         {

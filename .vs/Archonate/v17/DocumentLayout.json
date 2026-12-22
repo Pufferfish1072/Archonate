@@ -3,40 +3,20 @@
   "WorkspaceRootPath": "C:\\Users\\sbape\\Documents\\My Games\\Terraria\\tModLoader\\ModSources\\Archonate\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{9F8D5E01-1CF7-4006-8E2A-FE08A5DA97D5}|Archonate.csproj|c:\\users\\sbape\\documents\\my games\\terraria\\tmodloader\\modsources\\archonate\\worldgentriggerfile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{9F8D5E01-1CF7-4006-8E2A-FE08A5DA97D5}|Archonate.csproj|solutionrelative:worldgentriggerfile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{9F8D5E01-1CF7-4006-8E2A-FE08A5DA97D5}|Archonate.csproj|c:\\users\\sbape\\documents\\my games\\terraria\\tmodloader\\modsources\\archonate\\content\\items\\tileitems\\smokestacksmoketile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9F8D5E01-1CF7-4006-8E2A-FE08A5DA97D5}|Archonate.csproj|solutionrelative:content\\items\\tileitems\\smokestacksmoketile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{9F8D5E01-1CF7-4006-8E2A-FE08A5DA97D5}|Archonate.csproj|c:\\users\\sbape\\documents\\my games\\terraria\\tmodloader\\modsources\\archonate\\content\\worldgen\\mountain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{9F8D5E01-1CF7-4006-8E2A-FE08A5DA97D5}|Archonate.csproj|solutionrelative:content\\worldgen\\mountain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{9F8D5E01-1CF7-4006-8E2A-FE08A5DA97D5}|Archonate.csproj|c:\\users\\sbape\\documents\\my games\\terraria\\tmodloader\\modsources\\archonate\\content\\tiles\\doors\\demonsteelgateclosed.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9F8D5E01-1CF7-4006-8E2A-FE08A5DA97D5}|Archonate.csproj|solutionrelative:content\\tiles\\doors\\demonsteelgateclosed.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{9F8D5E01-1CF7-4006-8E2A-FE08A5DA97D5}|Archonate.csproj|c:\\users\\sbape\\documents\\my games\\terraria\\tmodloader\\modsources\\archonate\\content\\items\\armor\\blazingcrusaderbreastplate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{9F8D5E01-1CF7-4006-8E2A-FE08A5DA97D5}|Archonate.csproj|solutionrelative:content\\items\\armor\\blazingcrusaderbreastplate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{9F8D5E01-1CF7-4006-8E2A-FE08A5DA97D5}|Archonate.csproj|c:\\users\\sbape\\documents\\my games\\terraria\\tmodloader\\modsources\\archonate\\content\\tiles\\doors\\demonsteelgateopen.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9F8D5E01-1CF7-4006-8E2A-FE08A5DA97D5}|Archonate.csproj|solutionrelative:content\\tiles\\doors\\demonsteelgateopen.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{9F8D5E01-1CF7-4006-8E2A-FE08A5DA97D5}|Archonate.csproj|c:\\users\\sbape\\documents\\my games\\terraria\\tmodloader\\modsources\\archonate\\content\\dasheffects\\blazingshoulderramdasheffect.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{9F8D5E01-1CF7-4006-8E2A-FE08A5DA97D5}|Archonate.csproj|solutionrelative:content\\dasheffects\\blazingshoulderramdasheffect.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{9F8D5E01-1CF7-4006-8E2A-FE08A5DA97D5}|Archonate.csproj|c:\\users\\sbape\\documents\\my games\\terraria\\tmodloader\\modsources\\archonate\\build.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
-      "RelativeMoniker": "D:0:0:{9F8D5E01-1CF7-4006-8E2A-FE08A5DA97D5}|Archonate.csproj|solutionrelative:build.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{9F8D5E01-1CF7-4006-8E2A-FE08A5DA97D5}|Archonate.csproj|c:\\users\\sbape\\documents\\my games\\terraria\\tmodloader\\modsources\\archonate\\content\\tiles\\shale.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{9F8D5E01-1CF7-4006-8E2A-FE08A5DA97D5}|Archonate.csproj|solutionrelative:content\\tiles\\shale.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{9F8D5E01-1CF7-4006-8E2A-FE08A5DA97D5}|Archonate.csproj|c:\\users\\sbape\\documents\\my games\\terraria\\tmodloader\\modsources\\archonate\\content\\items\\tileitems\\shale.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{9F8D5E01-1CF7-4006-8E2A-FE08A5DA97D5}|Archonate.csproj|solutionrelative:content\\items\\tileitems\\shale.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{9F8D5E01-1CF7-4006-8E2A-FE08A5DA97D5}|Archonate.csproj|c:\\users\\sbape\\documents\\my games\\terraria\\tmodloader\\modsources\\archonate\\content\\tiles\\demonsteelduct.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{9F8D5E01-1CF7-4006-8E2A-FE08A5DA97D5}|Archonate.csproj|solutionrelative:content\\tiles\\demonsteelduct.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{9F8D5E01-1CF7-4006-8E2A-FE08A5DA97D5}|Archonate.csproj|c:\\users\\sbape\\documents\\my games\\terraria\\tmodloader\\modsources\\archonate\\content\\items\\demonsteelduct.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{9F8D5E01-1CF7-4006-8E2A-FE08A5DA97D5}|Archonate.csproj|solutionrelative:content\\items\\demonsteelduct.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{9F8D5E01-1CF7-4006-8E2A-FE08A5DA97D5}|Archonate.csproj|c:\\users\\sbape\\documents\\my games\\terraria\\tmodloader\\modsources\\archonate\\content\\items\\tileitems\\demonsteelgate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9F8D5E01-1CF7-4006-8E2A-FE08A5DA97D5}|Archonate.csproj|solutionrelative:content\\items\\tileitems\\demonsteelgate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -46,116 +26,59 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 3,
+          "SelectedChildIndex": 0,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "BlazingCrusaderBreastplate.cs",
-              "DocumentMoniker": "C:\\Users\\sbape\\Documents\\My Games\\Terraria\\tModLoader\\ModSources\\Archonate\\Content\\Items\\Armor\\BlazingCrusaderBreastplate.cs",
-              "RelativeDocumentMoniker": "Content\\Items\\Armor\\BlazingCrusaderBreastplate.cs",
-              "ToolTip": "C:\\Users\\sbape\\Documents\\My Games\\Terraria\\tModLoader\\ModSources\\Archonate\\Content\\Items\\Armor\\BlazingCrusaderBreastplate.cs",
-              "RelativeToolTip": "Content\\Items\\Armor\\BlazingCrusaderBreastplate.cs",
-              "ViewState": "AgIAABgAAAAAAAAAAAA5wCMAAAA5AAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-05T16:16:27.464Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "build.txt",
-              "DocumentMoniker": "C:\\Users\\sbape\\Documents\\My Games\\Terraria\\tModLoader\\ModSources\\Archonate\\build.txt",
-              "RelativeDocumentMoniker": "build.txt",
-              "ToolTip": "C:\\Users\\sbape\\Documents\\My Games\\Terraria\\tModLoader\\ModSources\\Archonate\\build.txt",
-              "RelativeToolTip": "build.txt",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAANAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
-              "WhenOpened": "2026-11-05T16:15:08.979Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "Mountain.cs",
-              "DocumentMoniker": "C:\\Users\\sbape\\Documents\\My Games\\Terraria\\tModLoader\\ModSources\\Archonate\\Content\\Worldgen\\Mountain.cs",
-              "RelativeDocumentMoniker": "Content\\Worldgen\\Mountain.cs",
-              "ToolTip": "C:\\Users\\sbape\\Documents\\My Games\\Terraria\\tModLoader\\ModSources\\Archonate\\Content\\Worldgen\\Mountain.cs",
-              "RelativeToolTip": "Content\\Worldgen\\Mountain.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAHAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-07-20T20:39:39.935Z"
-            },
-            {
-              "$type": "Document",
               "DocumentIndex": 0,
-              "Title": "WorldgenTriggerFile.cs",
-              "DocumentMoniker": "C:\\Users\\sbape\\Documents\\My Games\\Terraria\\tModLoader\\ModSources\\Archonate\\WorldgenTriggerFile.cs",
-              "RelativeDocumentMoniker": "WorldgenTriggerFile.cs",
-              "ToolTip": "C:\\Users\\sbape\\Documents\\My Games\\Terraria\\tModLoader\\ModSources\\Archonate\\WorldgenTriggerFile.cs",
-              "RelativeToolTip": "WorldgenTriggerFile.cs",
-              "ViewState": "AgIAAA8AAAAAAAAAAAAswCEAAABUAAAAAAAAAA==",
+              "Title": "SmokestackSmokeTile.cs",
+              "DocumentMoniker": "C:\\Users\\sbape\\Documents\\My Games\\Terraria\\tModLoader\\ModSources\\Archonate\\Content\\Items\\TileItems\\SmokestackSmokeTile.cs",
+              "RelativeDocumentMoniker": "Content\\Items\\TileItems\\SmokestackSmokeTile.cs",
+              "ToolTip": "C:\\Users\\sbape\\Documents\\My Games\\Terraria\\tModLoader\\ModSources\\Archonate\\Content\\Items\\TileItems\\SmokestackSmokeTile.cs",
+              "RelativeToolTip": "Content\\Items\\TileItems\\SmokestackSmokeTile.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABUAAABYAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-07-20T19:55:50.849Z",
+              "WhenOpened": "2026-12-01T21:55:41.089Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
-              "Title": "Shale.cs",
-              "DocumentMoniker": "C:\\Users\\sbape\\Documents\\My Games\\Terraria\\tModLoader\\ModSources\\Archonate\\Content\\Items\\TileItems\\Shale.cs",
-              "RelativeDocumentMoniker": "Content\\Items\\TileItems\\Shale.cs",
-              "ToolTip": "C:\\Users\\sbape\\Documents\\My Games\\Terraria\\tModLoader\\ModSources\\Archonate\\Content\\Items\\TileItems\\Shale.cs",
-              "RelativeToolTip": "Content\\Items\\TileItems\\Shale.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAABPAAAAAAAAAA==",
+              "DocumentIndex": 1,
+              "Title": "DemonSteelGateClosed.cs",
+              "DocumentMoniker": "C:\\Users\\sbape\\Documents\\My Games\\Terraria\\tModLoader\\ModSources\\Archonate\\Content\\Tiles\\Doors\\DemonSteelGateClosed.cs",
+              "RelativeDocumentMoniker": "Content\\Tiles\\Doors\\DemonSteelGateClosed.cs",
+              "ToolTip": "C:\\Users\\sbape\\Documents\\My Games\\Terraria\\tModLoader\\ModSources\\Archonate\\Content\\Tiles\\Doors\\DemonSteelGateClosed.cs",
+              "RelativeToolTip": "Content\\Tiles\\Doors\\DemonSteelGateClosed.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAuwC8AAAAJAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-07-20T19:46:48.03Z"
+              "WhenOpened": "2026-11-10T21:21:43.02Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "Shale.cs",
-              "DocumentMoniker": "C:\\Users\\sbape\\Documents\\My Games\\Terraria\\tModLoader\\ModSources\\Archonate\\Content\\Tiles\\Shale.cs",
-              "RelativeDocumentMoniker": "Content\\Tiles\\Shale.cs",
-              "ToolTip": "C:\\Users\\sbape\\Documents\\My Games\\Terraria\\tModLoader\\ModSources\\Archonate\\Content\\Tiles\\Shale.cs",
-              "RelativeToolTip": "Content\\Tiles\\Shale.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAWAAAAAAAAAA==",
+              "DocumentIndex": 2,
+              "Title": "DemonSteelGateOpen.cs",
+              "DocumentMoniker": "C:\\Users\\sbape\\Documents\\My Games\\Terraria\\tModLoader\\ModSources\\Archonate\\Content\\Tiles\\Doors\\DemonSteelGateOpen.cs",
+              "RelativeDocumentMoniker": "Content\\Tiles\\Doors\\DemonSteelGateOpen.cs",
+              "ToolTip": "C:\\Users\\sbape\\Documents\\My Games\\Terraria\\tModLoader\\ModSources\\Archonate\\Content\\Tiles\\Doors\\DemonSteelGateOpen.cs",
+              "RelativeToolTip": "Content\\Tiles\\Doors\\DemonSteelGateOpen.cs",
+              "ViewState": "AgIAACcAAAAAAAAAAAAQwC0AAABMAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-07-20T02:41:07.482Z"
+              "WhenOpened": "2026-11-10T21:42:31.257Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 3,
-              "Title": "BlazingShoulderRamDashEffect.cs",
-              "DocumentMoniker": "C:\\Users\\sbape\\Documents\\My Games\\Terraria\\tModLoader\\ModSources\\Archonate\\Content\\DashEffects\\BlazingShoulderRamDashEffect.cs",
-              "RelativeDocumentMoniker": "Content\\DashEffects\\BlazingShoulderRamDashEffect.cs",
-              "ToolTip": "C:\\Users\\sbape\\Documents\\My Games\\Terraria\\tModLoader\\ModSources\\Archonate\\Content\\DashEffects\\BlazingShoulderRamDashEffect.cs",
-              "RelativeToolTip": "Content\\DashEffects\\BlazingShoulderRamDashEffect.cs",
-              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Title": "DemonSteelGate.cs",
+              "DocumentMoniker": "C:\\Users\\sbape\\Documents\\My Games\\Terraria\\tModLoader\\ModSources\\Archonate\\Content\\Items\\TileItems\\DemonSteelGate.cs",
+              "RelativeDocumentMoniker": "Content\\Items\\TileItems\\DemonSteelGate.cs",
+              "ToolTip": "C:\\Users\\sbape\\Documents\\My Games\\Terraria\\tModLoader\\ModSources\\Archonate\\Content\\Items\\TileItems\\DemonSteelGate.cs",
+              "RelativeToolTip": "Content\\Items\\TileItems\\DemonSteelGate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAfAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-05-24T16:19:25.598Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 8,
-              "Title": "DemonSteelDuct.cs",
-              "DocumentMoniker": "C:\\Users\\sbape\\Documents\\My Games\\Terraria\\tModLoader\\ModSources\\Archonate\\Content\\Items\\DemonSteelDuct.cs",
-              "RelativeDocumentMoniker": "Content\\Items\\DemonSteelDuct.cs",
-              "ToolTip": "C:\\Users\\sbape\\Documents\\My Games\\Terraria\\tModLoader\\ModSources\\Archonate\\Content\\Items\\DemonSteelDuct.cs",
-              "RelativeToolTip": "Content\\Items\\DemonSteelDuct.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAPAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-05-22T01:01:20.396Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 7,
-              "Title": "DemonSteelDuct.cs",
-              "DocumentMoniker": "C:\\Users\\sbape\\Documents\\My Games\\Terraria\\tModLoader\\ModSources\\Archonate\\Content\\Tiles\\DemonSteelDuct.cs",
-              "RelativeDocumentMoniker": "Content\\Tiles\\DemonSteelDuct.cs",
-              "ToolTip": "C:\\Users\\sbape\\Documents\\My Games\\Terraria\\tModLoader\\ModSources\\Archonate\\Content\\Tiles\\DemonSteelDuct.cs",
-              "RelativeToolTip": "Content\\Tiles\\DemonSteelDuct.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAqAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-07-20T03:18:57.611Z"
+              "WhenOpened": "2026-11-16T23:43:40.584Z",
+              "EditorCaption": ""
             }
           ]
         }
