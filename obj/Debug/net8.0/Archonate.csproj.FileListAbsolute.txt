@@ -1,0 +1,14 @@
+C:\Users\sbape\Documents\My Games\Terraria\tModLoader\ModSources\Archonate\bin\Debug\net8.0\Archonate.deps.json
+C:\Users\sbape\Documents\My Games\Terraria\tModLoader\ModSources\Archonate\bin\Debug\net8.0\Archonate.dll
+C:\Users\sbape\Documents\My Games\Terraria\tModLoader\ModSources\Archonate\bin\Debug\net8.0\Archonate.pdb
+C:\Users\sbape\Documents\My Games\Terraria\tModLoader\ModSources\Archonate\bin\Debug\net8.0\CalamityMod_v2.0.4.6.dll
+C:\Users\sbape\Documents\My Games\Terraria\tModLoader\ModSources\Archonate\obj\Debug\net8.0\Archonate.csproj.AssemblyReference.cache
+C:\Users\sbape\Documents\My Games\Terraria\tModLoader\ModSources\Archonate\obj\Debug\net8.0\Archonate.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\sbape\Documents\My Games\Terraria\tModLoader\ModSources\Archonate\obj\Debug\net8.0\Archonate.AssemblyInfoInputs.cache
+C:\Users\sbape\Documents\My Games\Terraria\tModLoader\ModSources\Archonate\obj\Debug\net8.0\Archonate.AssemblyInfo.cs
+C:\Users\sbape\Documents\My Games\Terraria\tModLoader\ModSources\Archonate\obj\Debug\net8.0\Archonate.csproj.CoreCompileInputs.cache
+C:\Users\sbape\Documents\My Games\Terraria\tModLoader\ModSources\Archonate\obj\Debug\net8.0\Archonate.csproj.Up2Date
+C:\Users\sbape\Documents\My Games\Terraria\tModLoader\ModSources\Archonate\obj\Debug\net8.0\Archonate.dll
+C:\Users\sbape\Documents\My Games\Terraria\tModLoader\ModSources\Archonate\obj\Debug\net8.0\refint\Archonate.dll
+C:\Users\sbape\Documents\My Games\Terraria\tModLoader\ModSources\Archonate\obj\Debug\net8.0\Archonate.pdb
+C:\Users\sbape\Documents\My Games\Terraria\tModLoader\ModSources\Archonate\obj\Debug\net8.0\ref\Archonate.dll

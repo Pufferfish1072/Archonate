@@ -1,0 +1,88 @@
+Items: {
+	DemonSteelPlating: {
+		Tooltip: ""
+		DisplayName: Demon Steel Plating
+	}
+
+	DemonSteelDuct: {
+		DisplayName: Demon Steel Duct
+		Tooltip: ""
+	}
+
+	MoltenCore: {
+		Tooltip: ""
+		DisplayName: Molten Core
+	}
+
+	DemonSteelIngot: {
+		Tooltip: ""
+		DisplayName: Demon Steel Ingot
+	}
+
+	BlazingCrusaderHelm: {
+		Tooltip:
+			'''
+			7% increased melee damage
+			Enemies hit with Melee weapons will be set on fire.
+			'''
+		DisplayName: Blazing Crusader Helm
+	}
+
+	BlazingCrusaderBreastplate: {
+		DisplayName: Blazing Crusader Breastplate
+		Tooltip:
+			'''
+			10% increased melee damage
+			7% increased melee critical strike chance
+			Grants a shoulder-ram dash that inflicts long-lasting Hellfire on contact
+			'''
+	}
+
+	BlazingCrusaderGreaves: {
+		Tooltip:
+			'''
+			7% increased melee damage
+			10% increased movement speed
+			'''
+		DisplayName: Blazing Crusader Greaves
+	}
+
+	DemonSteelPlatingWall: {
+		Tooltip: ""
+		DisplayName: Demon Steel Plating Wall
+	}
+
+	DemonSteelDuctWall: {
+		Tooltip: ""
+		DisplayName: Demon Steel Duct Wall
+	}
+
+	DemonSteelForge: {
+		Tooltip: ""
+		DisplayName: Demon Steel Forge
+	}
+
+	DemonSteelPlatform: {
+		DisplayName: Demon Steel Platform
+		Tooltip: ""
+	}
+
+	Shale: {
+		DisplayName: Shale
+		Tooltip: ""
+	}
+}
+
+Buffs: {
+	BlazingCrusaderFire: {
+		DisplayName: Blazing Crusader Fire
+		Description: Mods.Archonate.Buffs.BlazingCrusaderFire.Description
+	}
+
+	BlazingCrusaderHellfire: {
+		Description: Mods.Archonate.Buffs.BlazingCrusaderHellfire.Description
+		DisplayName: Blazing Crusader Hellfire
+	}
+}
+
+WorldGen.MountainPassMessage: Mods.Archonate.WorldGen.MountainPassMessage
